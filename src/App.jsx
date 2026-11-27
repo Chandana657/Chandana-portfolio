@@ -3,12 +3,12 @@ import { useEffect } from 'react'
 import './App.css'
 
 const skills = [
-  { category: 'Programming', items: ['R','Java', 'Python'] },
+  { category: 'Programming', items: ['R', 'Java', 'Python'] },
   { category: 'Frontend', items: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS'] },
   { category: 'Backend', items: ['Python', 'Flask', 'REST APIs'] },
   { category: 'Database', items: ['MySQL'] },
   { category: 'Tools & Platforms', items: ['Git', 'GitHub', 'Docker', 'VS Code'] },
-  { category: 'Data Analytics', items: ['Excel','Power BI'] },
+  { category: 'Data Analytics', items: ['Excel', 'Power BI'] },
 ]
 
 const projects = [
@@ -42,6 +42,16 @@ const projects = [
     technologies: ['Python', 'Flask', 'PostgreSQL', 'PostGIS', 'React'],
     github: 'https://github.com/Chandana657/Darukaa-earth',
     accent: 'pink',
+  },
+  {
+    number: '04',
+    name: 'Mini E-commerce Website',
+    type: 'FRONTEND WEB DEVELOPMENT',
+    description:
+      'A beginner-friendly e-commerce website featuring product listings and a shopping cart, built using HTML, CSS and JavaScript.',
+    technologies: ['HTML', 'CSS', 'JavaScript'],
+    github: 'https://github.com/Chandana657/mini-ecommerce',
+    accent: 'purple',
   },
 ]
 
@@ -240,7 +250,9 @@ function App() {
               style={{ transitionDelay: `${index * 70}ms` }}
             >
               <div className="skill-card-top">
-                <span className="skill-symbol">{['⌘', '◫', '⌁', '▤', '⚙', '▥'][index]}</span>
+                <span className="skill-symbol">
+                  {['⌘', '◫', '⌁', '▤', '⚙', '▥'][index]}
+                </span>
                 <span className="skill-number">0{index + 1}</span>
               </div>
               <h3>{skill.category}</h3>
@@ -270,7 +282,7 @@ function App() {
               style={{ transitionDelay: `${index * 100}ms` }}
             >
               <div className="project-top">
-                <span className="project-number">{project.number} / 03</span>
+                <span className="project-number">{project.number} / 04</span>
                 <span className="project-arrow">↗</span>
               </div>
 
@@ -289,7 +301,12 @@ function App() {
                 ))}
               </div>
 
-              <a href={project.github} target="_blank" rel="noreferrer" className="project-link">
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noreferrer"
+                className="project-link"
+              >
                 View on GitHub <span>↗</span>
               </a>
             </article>
@@ -311,8 +328,10 @@ function App() {
             <span className="eyebrow">UNDERGRADUATE</span>
             <h3>Bachelor of Engineering</h3>
             <h4>Computer Science Engineering</h4>
-            <p>Currently pursuing my degree and building practical
-              knowledge through coursework and projects.</p>
+            <p>
+              Currently pursuing my degree and building practical
+              knowledge through coursework and projects.
+            </p>
           </div>
           <span className="education-status">In Progress</span>
         </div>
